@@ -24,9 +24,6 @@ intellijPlatform {
         version = project.version.toString()
         description = "Adds the \"Select Opened File\" action to the Commit tool window. See <a href=\"https://youtrack.jetbrains.com/issue/IJPL-73117\">IJPL-73117</a>."
         vendor.name = group.toString()
-        ideaVersion {
-            sinceBuild = "242"
-            untilBuild = provider { null }
-        }
+        ideaVersion.sinceBuild = "242"
     }
 }
